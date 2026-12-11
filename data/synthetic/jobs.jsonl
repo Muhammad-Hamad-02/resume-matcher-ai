@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "ML Engineer", "required_skills": ["React", "FastAPI", "Node.js"], "preferred_skills": ["SQL", "JavaScript"], "created_at": "2026-03-26T17:00:00"}
+{"job_id": "J002", "title": "ML Engineer", "required_skills": ["AWS", "React", "Docker"], "preferred_skills": ["Machine Learning", "JavaScript"], "created_at": "2026-02-17T20:00:00"}
+{"job_id": "J003", "title": "Backend Developer", "required_skills": ["Docker", "Python", "React"], "preferred_skills": ["AWS", "SQL"], "created_at": "2026-04-20T12:00:00"}
+{"job_id": "J004", "title": "Backend Developer", "required_skills": ["React", "Git", "SQL"], "preferred_skills": ["Docker", "Machine Learning"], "created_at": "2026-01-17T18:00:00"}
+{"job_id": "J005", "title": "Data Analyst", "required_skills": ["FastAPI", "Node.js", "Machine Learning"], "preferred_skills": ["Git", "JavaScript"], "created_at": "2026-04-28T03:00:00"}
+{"job_id": "J006", "title": "Backend Developer", "required_skills": ["AWS", "FastAPI", "Machine Learning"], "preferred_skills": ["SQL", "React"], "created_at": "2026-04-11T18:00:00"}
+{"job_id": "J007", "title": "DevOps Engineer", "required_skills": ["Machine Learning", "Git", "AWS"], "preferred_skills": ["SQL", "JavaScript"], "created_at": "2026-03-18T19:00:00"}
+{"job_id": "J008", "title": "Frontend Developer", "required_skills": ["JavaScript", "Node.js", "Machine Learning"], "preferred_skills": ["Python", "Git"], "created_at": "2026-03-20T03:00:00"}
+{"job_id": "J009", "title": "ML Engineer", "required_skills": ["Machine Learning", "Node.js", "Docker"], "preferred_skills": ["React", "SQL"], "created_at": "2026-02-05T18:00:00"}
+{"job_id": "J010", "title": "Frontend Developer", "required_skills": ["Docker", "Node.js", "AWS"], "preferred_skills": ["Machine Learning", "SQL"], "created_at": "2026-02-14T17:00:00"}
+{"job_id": "J011", "title": "Backend Developer", "required_skills": ["AWS", "SQL", "Node.js"], "preferred_skills": ["JavaScript", "Git"], "created_at": "2026-04-26T19:00:00"}
+{"job_id": "J012", "title": "DevOps Engineer", "required_skills": ["Machine Learning", "Python", "AWS"], "preferred_skills": ["JavaScript", "Docker"], "created_at": "2026-04-09T17:00:00"}
+{"job_id": "J013", "title": "Frontend Developer", "required_skills": ["AWS", "Docker", "Git"], "preferred_skills": ["React", "Machine Learning"], "created_at": "2026-04-24T15:00:00"}
+{"job_id": "J014", "title": "DevOps Engineer", "required_skills": ["JavaScript", "Python", "React"], "preferred_skills": ["Node.js", "FastAPI"], "created_at": "2026-03-12T07:00:00"}
+{"job_id": "J015", "title": "DevOps Engineer", "required_skills": ["SQL", "Node.js", "AWS"], "preferred_skills": ["Git", "Machine Learning"], "created_at": "2026-05-07T17:00:00"}
+{"job_id": "J016", "title": "Backend Developer", "required_skills": ["JavaScript", "Git", "SQL"], "preferred_skills": ["Docker", "AWS"], "created_at": "2026-04-04T17:00:00"}
+{"job_id": "J017", "title": "Backend Developer", "required_skills": ["AWS", "FastAPI", "React"], "preferred_skills": ["Git", "Python"], "created_at": "2026-03-05T09:00:00"}
+{"job_id": "J018", "title": "Frontend Developer", "required_skills": ["AWS", "SQL", "Machine Learning"], "preferred_skills": ["Docker", "Python"], "created_at": "2026-04-23T03:00:00"}
+{"job_id": "J019", "title": "Frontend Developer", "required_skills": ["React", "Machine Learning", "Docker"], "preferred_skills": ["JavaScript", "SQL"], "created_at": "2026-02-05T06:00:00"}
+{"job_id": "J020", "title": "Data Analyst", "required_skills": ["Python", "Machine Learning", "SQL"], "preferred_skills": ["AWS", "Docker"], "created_at": "2026-02-13T10:00:00"}
+{"job_id": "J021", "title": "Frontend Developer", "required_skills": ["SQL", "Git", "JavaScript"], "preferred_skills": ["AWS", "React"], "created_at": "2026-01-16T08:00:00"}
+{"job_id": "J022", "title": "ML Engineer", "required_skills": ["Node.js", "React", "Git"], "preferred_skills": ["Machine Learning", "AWS"], "created_at": "2026-03-05T21:00:00"}
+{"job_id": "J023", "title": "Backend Developer", "required_skills": ["AWS", "Node.js", "SQL"], "preferred_skills": ["Machine Learning", "React"], "created_at": "2026-04-07T14:00:00"}
+{"job_id": "J024", "title": "Data Analyst", "required_skills": ["JavaScript", "Docker", "SQL"], "preferred_skills": ["Machine Learning", "Node.js"], "created_at": "2026-04-27T15:00:00"}
+{"job_id": "J025", "title": "DevOps Engineer", "required_skills": ["Git", "Python", "JavaScript"], "preferred_skills": ["Machine Learning", "React"], "created_at": "2026-04-02T02:00:00"}
+{"job_id": "J026", "title": "Data Analyst", "required_skills": ["Docker", "React", "Git"], "preferred_skills": ["AWS", "JavaScript"], "created_at": "2026-05-07T08:00:00"}
+{"job_id": "J027", "title": "Backend Developer", "required_skills": ["SQL", "Machine Learning", "Node.js"], "preferred_skills": ["Git", "React"], "created_at": "2026-03-29T21:00:00"}
+{"job_id": "J028", "title": "ML Engineer", "required_skills": ["Python", "JavaScript", "AWS"], "preferred_skills": ["Git", "Docker"], "created_at": "2026-02-10T14:00:00"}
+{"job_id": "J029", "title": "Data Analyst", "required_skills": ["Python", "Docker", "React"], "preferred_skills": ["Machine Learning", "JavaScript"], "created_at": "2026-03-19T05:00:00"}
+{"job_id": "J030", "title": "ML Engineer", "required_skills": ["JavaScript", "Machine Learning", "SQL"], "preferred_skills": ["Python", "Node.js"], "created_at": "2026-02-12T01:00:00"}
+{"job_id": "J031", "title": "Frontend Developer", "required_skills": ["SQL", "React", "Docker"], "preferred_skills": ["Machine Learning", "Python"], "created_at": "2026-01-25T00:00:00"}
+{"job_id": "J032", "title": "ML Engineer", "required_skills": ["AWS", "JavaScript", "Node.js"], "preferred_skills": ["SQL", "FastAPI"], "created_at": "2026-05-13T21:00:00"}
+{"job_id": "J033", "title": "Frontend Developer", "required_skills": ["Python", "Git", "Machine Learning"], "preferred_skills": ["Docker", "FastAPI"], "created_at": "2026-04-19T22:00:00"}
+{"job_id": "J034", "title": "Data Analyst", "required_skills": ["AWS", "JavaScript", "React"], "preferred_skills": ["Git", "Python"], "created_at": "2026-01-27T03:00:00"}
+{"job_id": "J035", "title": "DevOps Engineer", "required_skills": ["Machine Learning", "SQL", "Node.js"], "preferred_skills": ["React", "JavaScript"], "created_at": "2026-02-06T02:00:00"}
+{"job_id": "J036", "title": "Frontend Developer", "required_skills": ["Git", "Python", "Node.js"], "preferred_skills": ["React", "AWS"], "created_at": "2026-02-24T20:00:00"}
+{"job_id": "J037", "title": "DevOps Engineer", "required_skills": ["Docker", "AWS", "React"], "preferred_skills": ["Python", "Git"], "created_at": "2026-02-05T03:00:00"}
+{"job_id": "J038", "title": "Backend Developer", "required_skills": ["Docker", "Machine Learning", "Git"], "preferred_skills": ["Node.js", "JavaScript"], "created_at": "2026-03-05T08:00:00"}
+{"job_id": "J039", "title": "Data Analyst", "required_skills": ["React", "FastAPI", "SQL"], "preferred_skills": ["Docker", "Machine Learning"], "created_at": "2026-01-07T21:00:00"}
+{"job_id": "J040", "title": "Backend Developer", "required_skills": ["React", "FastAPI", "Git"], "preferred_skills": ["Machine Learning", "AWS"], "created_at": "2026-03-17T20:00:00"}
+{"job_id": "J041", "title": "DevOps Engineer", "required_skills": ["React", "AWS", "Docker"], "preferred_skills": ["Python", "JavaScript"], "created_at": "2026-05-08T20:00:00"}
+{"job_id": "J042", "title": "DevOps Engineer", "required_skills": ["JavaScript", "FastAPI", "Python"], "preferred_skills": ["Node.js", "Docker"], "created_at": "2026-02-03T12:00:00"}
+{"job_id": "J043", "title": "DevOps Engineer", "required_skills": ["Docker", "Machine Learning", "Node.js"], "preferred_skills": ["Git", "React"], "created_at": "2026-01-19T00:00:00"}
+{"job_id": "J044", "title": "DevOps Engineer", "required_skills": ["JavaScript", "Python", "SQL"], "preferred_skills": ["Git", "FastAPI"], "created_at": "2026-01-16T12:00:00"}
+{"job_id": "J045", "title": "DevOps Engineer", "required_skills": ["SQL", "FastAPI", "Docker"], "preferred_skills": ["React", "Machine Learning"], "created_at": "2026-04-13T02:00:00"}
+{"job_id": "J046", "title": "Frontend Developer", "required_skills": ["FastAPI", "Node.js", "SQL"], "preferred_skills": ["Python", "Git"], "created_at": "2026-01-21T16:00:00"}
+{"job_id": "J047", "title": "ML Engineer", "required_skills": ["Node.js", "FastAPI", "Machine Learning"], "preferred_skills": ["React", "SQL"], "created_at": "2026-01-17T09:00:00"}
+{"job_id": "J048", "title": "DevOps Engineer", "required_skills": ["React", "Python", "Git"], "preferred_skills": ["FastAPI", "AWS"], "created_at": "2026-01-30T14:00:00"}
+{"job_id": "J049", "title": "Backend Developer", "required_skills": ["Git", "Python", "SQL"], "preferred_skills": ["Machine Learning", "Docker"], "created_at": "2026-02-14T03:00:00"}
+{"job_id": "J050", "title": "Data Analyst", "required_skills": ["Node.js", "Python", "Git"], "preferred_skills": ["React", "AWS"], "created_at": "2026-05-14T16:00:00"}
+{"job_id": "J051", "title": "Data Analyst", "required_skills": ["Node.js", "Machine Learning", "Git"], "preferred_skills": ["FastAPI", "AWS"], "created_at": "2026-01-31T00:00:00"}
+{"job_id": "J052", "title": "Backend Developer", "required_skills": ["Docker", "SQL", "JavaScript"], "preferred_skills": ["Node.js", "Machine Learning"], "created_at": "2026-05-28T20:00:00"}
+{"job_id": "J053", "title": "Data Analyst", "required_skills": ["AWS", "Git", "Machine Learning"], "preferred_skills": ["Python", "React"], "created_at": "2026-05-26T05:00:00"}
+{"job_id": "J054", "title": "DevOps Engineer", "required_skills": ["Node.js", "SQL", "JavaScript"], "preferred_skills": ["FastAPI", "Machine Learning"], "created_at": "2026-01-30T07:00:00"}
+{"job_id": "J055", "title": "ML Engineer", "required_skills": ["Python", "Git", "FastAPI"], "preferred_skills": ["JavaScript", "AWS"], "created_at": "2026-05-01T11:00:00"}
+{"job_id": "J056", "title": "Data Analyst", "required_skills": ["Node.js", "Git", "Python"], "preferred_skills": ["SQL", "Machine Learning"], "created_at": "2026-04-18T07:00:00"}
+{"job_id": "J057", "title": "Backend Developer", "required_skills": ["React", "Docker", "Machine Learning"], "preferred_skills": ["Node.js", "Python"], "created_at": "2026-05-27T11:00:00"}
+{"job_id": "J058", "title": "Backend Developer", "required_skills": ["FastAPI", "Python", "Node.js"], "preferred_skills": ["JavaScript", "SQL"], "created_at": "2026-01-12T12:00:00"}
+{"job_id": "J059", "title": "Backend Developer", "required_skills": ["AWS", "SQL", "FastAPI"], "preferred_skills": ["Node.js", "Python"], "created_at": "2026-05-22T14:00:00"}
+{"job_id": "J060", "title": "Data Analyst", "required_skills": ["Machine Learning", "React", "SQL"], "preferred_skills": ["AWS", "Node.js"], "created_at": "2026-03-04T14:00:00"}
